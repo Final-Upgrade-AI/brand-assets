@@ -1,0 +1,45 @@
+/* Final Upgrade Brand DNA: reusable deck components (Nov 20, 2026)
+   See BRAND-DNA.md. Sizes assume a 1920 x 1080 slide canvas. */
+
+:root{
+  --pink:#FF2DB6;        /* the only pink */
+  --deep:#4A1985;        /* offset colour next to pink; Upgrade University */
+  --purple:#812DFF;      /* brand purple, only on its own */
+  --ink:#14101C;
+  --hair:#E5B2D3;        /* 2px frames */
+  --lav:#F7F3FF;         /* Upgrade University card body */
+  --rr:12px;             /* hand-made corner */
+  --gutter:12px;
+  --h:"Poppins",system-ui,sans-serif;
+  --b:"Roboto",system-ui,sans-serif;
+}
+
+/* Tilted sticker: the eyebrow on the headline's corner */
+.dna-sticker{display:inline-block;align-self:flex-start;background:var(--deep);color:#fff;font:800 18px/1 var(--h);letter-spacing:.12em;text-transform:uppercase;padding:13px 24px 11px;border-radius:999px;transform:rotate(-4deg);transform-origin:left center;position:relative;z-index:3}
+
+/* Cards */
+.dna-card{position:relative;background:#fff;border:2px solid var(--hair);border-radius:var(--rr)}
+.dna-card.pink{background:var(--pink);border-color:var(--pink);color:#fff}
+.dna-row{display:grid;gap:var(--gutter)}
+
+/* Straddle tab: label centred on the card's top edge */
+.dna-tab{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);background:#fff;border:3px solid var(--pink);border-radius:999px;padding:10px 26px;font:800 22px/1.15 var(--h);color:var(--pink);white-space:nowrap;z-index:2}
+.dna-card.has-tab{padding-top:56px}
+
+/* Shared-edge grid: cells share 2px pink borders, outer corners rounded */
+.dna-shared{display:grid;gap:0}
+.dna-shared>*{background:#fff;border:2px solid var(--pink);margin:0 -2px -2px 0}
+/* round the four outer corners per grid with :nth-child rules for its column count */
+
+/* Outline stats on pink, sparkles in the gaps */
+.dna-stat{border:3px solid #fff;border-radius:var(--rr);text-align:center;color:#fff}
+.dna-sparkle{width:24px;height:24px;background:currentColor;clip-path:path('M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z')}
+
+/* Editorial frame that runs off the slide, with a tilted frame behind */
+.dna-frame{position:absolute;border:2px solid var(--hair);border-radius:var(--rr);background:#fff}
+.dna-frame.behind{transform:rotate(-1.6deg);transform-origin:0 0}
+
+/* Two weights in one headline */
+.dna-h2{font:300 74px/1.08 var(--h);letter-spacing:-1.5px}
+.dna-h2 b{font-weight:700;color:var(--pink)}
+.dna-h2 .offset{color:var(--deep)}
