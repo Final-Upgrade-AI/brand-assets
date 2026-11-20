@@ -1,0 +1,90 @@
+# Brand DNA: the official rulebook
+
+This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Nov 20, 2026, from Dominique's decisions in the Deck Design DNA review.
+
+The DNA came from reverse-engineering the team's hand-built decks (the Masterdeck and the 11 decks in the creds archive, 227 pages) and rebuilding each pattern in code, so AI-built work can look as designed as the hand-built work.
+
+Reference pages live in `dna/examples/`. The reusable CSS lives in `dna/deck-dna.css`. The colour checker lives in `scripts/check_colours.py`.
+
+## 1. Colours
+
+| Name | Hex | Use |
+|------|-----|-----|
+| Pink | `#FF2DB6` | The only pink. Brand Bible 2026 and finalupgrade.ai. |
+| Dark purple | `#4A1985` | The offset colour. Any time pink alternates with a second colour, this is the second colour. Upgrade University's main colour. |
+| Brand purple | `#812DFF` | Only on its own. Never in the same line, sentence or shape group as pink. |
+| Ink | `#14101C` | Body text. Not used as the highlight or offset colour. |
+| Hairline | `#E5B2D3` | Thin 2px frames around boxes, so full pink stays for words that matter. |
+| White | `#FFFFFF` | Default ground. Light by default, never black slides. |
+
+Rules:
+
+- **One pink.** `#FF2DB6` everywhere. The old `#FF00B9` is never used in new work.
+- **No clown behaviour.** Pink next to the bright brand purple in one line or one element looks wrong. When pink alternates with another colour (headline halves, highlight words, tags, second-colour shapes, multi-colour slides), use the dark purple `#4A1985`.
+- **Black is not the offset.** Highlight words on a pink slide go dark purple, not black.
+- **Flat colour.** No gradients, no drop or offset shadows, no green, no pastel washes.
+- **Every design check confirms the colours.** Run `python3 scripts/check_colours.py <file>` before anything goes out. It flags the old pink, off-palette pinks and purples, and pink sitting next to brand purple.
+
+Open decision: the logo files in this repo (`fu/`, `cu/`, `brandmark/`, `astrocat/`, `uu/`) are still in the old pink `#FF00B9`. Silvia has been asked whether the change to `#FF2DB6` was intentional. Once confirmed, the logo files get re-exported in `#FF2DB6`, and the old files move to `archive/`.
+
+## 2. Logos
+
+- Always use the real logo file from this repo. Never redraw, rebuild or fake a logo.
+- The Final Upgrade logo is the toggle-shaped pill. Never square it off, never redraw it as a design element, never fake its two-part pill in CSS.
+- On a picture or a strong colour (pink, dark purple), the logo goes white.
+- When the company name is written out, don't repeat it right next to the logo. The logo sits alone, top right on docs and designs.
+
+## 3. The look: hand-made, not generated
+
+Content slides use the rounded hand-made look of the team's best decks: rounded boxes (12px), pill-shaped tabs on box edges, tight gutters. Pricing tables are the exception (see pattern 10).
+
+The eight moves that make it look designed:
+
+1. **Tabs that straddle the edge.** A label sits on the box's top line, centred, half in and half out. White fill, 3px pink outline, pill shape.
+2. **Tight gutters.** Boxes sit 12px apart on a 1920px canvas, so a row reads as one object. AI defaults of 40px+ scatter the eye.
+3. **Tint hairlines.** Frames are 2px `#E5B2D3`, not full pink.
+4. **Frames that break the slide.** Boxes run off the right or bottom edge, or sit on a second frame tilted about 1.6 degrees behind (a stack of paper).
+5. **One hand-drawn mark per slide.** A scribble circle round one word, an underline swoosh or a loose arrow. One only, in ink or pink.
+6. **Two weights in one headline.** Light ink plus bold pink, sentence case, ending with a full stop.
+7. **The tilted sticker.** The eyebrow becomes a dark purple tag rotated about -4 to -5 degrees, landing on the headline's corner without covering its letters.
+8. **Structure carries the design.** Header band plus divider plus body inside a box, shared borders, one odd card out. No decoration needed.
+
+## 4. Patterns
+
+All sizes are pixels on the 1920 x 1080 canvas.
+
+| # | Pattern | Spec |
+|---|---------|------|
+| 1 | Straddle-tab cards | Pink cards, 12px gutter, 84px outer margin, 12px corners. White tab with 3px pink outline, ~68px tall, centred on the top edge. Tab label on one line. Body starts ~74px below the edge. Problem line regular, answer line bold. Left-aligned, never justified. |
+| 2 | Header slab + outline columns | Pink slab bleeding off the left edge with the title in white caps. Sticker on its corner. Outline columns (2px pink) with the same straddle tabs. Dark purple for eyebrows and sub-heads. |
+| 3 | Editorial frame, stacked and bleeding | Headline in two weights with one scribble. Hairline frame (2px `#E5B2D3`) running off the right and bottom edges, a second frame tilted -1.6 degrees behind it. 2 x 2 text grid inside, pink heads with full stops. Line icon outside the frame, overlapping its edge. |
+| 4 | Bleed-off problem cards | Hairline cards open at the bottom, running off the slide. Swoosh under the bold half of the headline. |
+| 5 | Quadrant with header-band boxes | Dashed axes, labels in pink one way and dark purple the other. Each box: caps label and verdict, divider, body, a pink "e.g." line. |
+| 6 | Shared-edge grid + the odd one out | Cells share their 2px pink borders, outer corners rounded. Big pink numerals. One narrower card in dark purple outline, rotated 2 degrees, standing apart. |
+| 7 | White outline stats on pink | Pink ground, 3px white outline boxes, four-point sparkles in the gaps. Highlight words in dark purple. |
+| 8 | Icon-header pathway cards | 4px dark purple outline, lavender body, white header band with a divider, line icon top right. "Perfect for:" bold, description in italics. Upgrade University's look. |
+| 9 | Hexagon steps on a rail | Pale rail behind three hexagons (pink, dark purple, pink), white line icons, closing band in pink. |
+| 10 | Pricing table | Brand Bible: 4px corners, no capsule chain (it looks goofy). Option under review: Brand Bible table with only the two outer ends of each row rounded. |
+
+## 5. Text on slides
+
+- Never leave a single word or number alone on the last line. Even the lines out.
+- Headlines and short subtext run on one line when they fit.
+- "and" becomes "&" in headers, subheads, tags, captions and lists; paragraphs keep "and".
+- Body text at 19px or more on the 1920 canvas.
+- Words on photos must read: no glows or text shadows; only the title sits on an image.
+
+## 6. What not to copy from the old decks
+
+- Justified body text (wide gaps between words).
+- Stickers covering headline letters.
+- Two-line labels squeezed into small tabs.
+- Two different pinks in one deck.
+- Gradient tags, and pink with bright purple in one shape.
+- Lonely last words on a line.
+- Yellow highlight words.
+- Grey tiles with a pink top border (the generic AI look).
+
+## 7. Applied so far
+
+- `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V14 DNA Options.html` (Desktop/General Credentials): the FS credentials with this DNA, A and B options on seven slides for review.
