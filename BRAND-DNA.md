@@ -66,7 +66,13 @@ All sizes are pixels on the 1920 x 1080 canvas.
 | 9 | Hexagon steps on a rail | Pale rail behind three hexagons (pink, dark purple, pink), white line icons, closing band in pink. |
 | 10 | Pricing table | Brand Bible: 4px corners, no capsule chain (it looks goofy). Option under review: Brand Bible table with only the two outer ends of each row rounded. |
 
-## 5. Text on slides
+## 5. Space and layout logic
+
+**White space.** Content sits balanced on the slide, top to bottom. Never bunch the content high and leave a big blank strip at the bottom: move the boxes down or space them out. A box with a lot of blank space inside is a box that's too big for its words, so move the text up to fill it or resize the box.
+
+**Rows that look paired must be paired.** Never stack two rows with the same number of items (four logo boxes over four text blocks, say) unless each item really belongs to the one above it, because readers assume the box on top matches the text underneath. When the rows aren't pairs, give the second row its own label and a different grid (a 2 x 2 under a row of four, three per line under four), or pair them for real.
+
+## 6. Text on slides
 
 - Never leave a single word or number alone on the last line. Even the lines out.
 - Headlines and short subtext run on one line when they fit.
@@ -74,7 +80,7 @@ All sizes are pixels on the 1920 x 1080 canvas.
 - Body text at 19px or more on the 1920 canvas.
 - Words on photos must read: no glows or text shadows; only the title sits on an image.
 
-## 6. What not to copy from the old decks
+## 7. What not to copy from the old decks
 
 - Justified body text (wide gaps between words).
 - Stickers covering headline letters.
@@ -85,6 +91,7 @@ All sizes are pixels on the 1920 x 1080 canvas.
 - Yellow highlight words.
 - Grey tiles with a pink top border (the generic AI look).
 
-## 7. Applied so far
+## 8. Applied so far
 
 - `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V14 DNA Options.html` (Desktop/General Credentials): the FS credentials with this DNA, A and B options on seven slides for review.
+- `Final Upgrade AI - Media Credentials - Nov 2026 - V19.html` and `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V19.html` (Desktop/General Credentials): the short general credentials, with the space and layout rules applied. Use these as the model of the finished look.
