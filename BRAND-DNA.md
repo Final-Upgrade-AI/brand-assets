@@ -1,6 +1,6 @@
 # Brand DNA: the official rulebook
 
-This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Nov 20, 2026, from Dominique's decisions in the Deck Design DNA review.
+This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Nov 27, 2026, from Dominique's decisions in the Deck Design DNA review.
 
 The DNA came from reverse-engineering the team's hand-built decks (the Masterdeck and the 11 decks in the creds archive, 227 pages) and rebuilding each pattern in code, so AI-built work can look as designed as the hand-built work.
 
@@ -22,6 +22,8 @@ Rules:
 - **One pink.** `#FF2DB6` everywhere. The old `#FF00B9` is never used in new work.
 - **No clown behaviour.** Pink next to the bright brand purple in one line or one element looks wrong. When pink alternates with another colour (headline halves, highlight words, tags, second-colour shapes, multi-colour slides), use the dark purple `#4A1985`.
 - **Black is not the offset.** Highlight words on a pink slide go dark purple, not black.
+- **Text on pink or purple is always white.** Every sticker, tag, card, button and band. Black or ink text on purple is never used.
+- **No fades.** No gradient fades or scrims over slide content, at the bottom or anywhere else.
 - **Flat colour.** No gradients, no drop or offset shadows, no green, no pastel washes.
 - **Every design check confirms the colours.** Run `python3 scripts/check_colours.py <file>` before anything goes out. It flags the old pink, off-palette pinks and purples, and pink sitting next to brand purple.
 
@@ -31,7 +33,9 @@ Open decision: the logo files in this repo (`fu/`, `cu/`, `brandmark/`, `astroca
 
 - Always use the real logo file from this repo. Never redraw, rebuild or fake a logo.
 - The Final Upgrade logo is the toggle-shaped pill. Never square it off, never redraw it as a design element, never fake its two-part pill in CSS.
-- On a picture or a strong colour (pink, dark purple), the logo goes white.
+- On a picture or a strong colour (pink, dark purple), the logo goes white, sitting straight on the picture with no white strip behind it.
+- The logo always contrasts with what's behind it: a white logo never sits on a light patch (a pale sky, say). Check the logo's contrast on every slide.
+- Client logos in one row look the same size. Compare them side by side; no single logo looks giant.
 - When the company name is written out, don't repeat it right next to the logo. The logo sits alone, top right on docs and designs.
 
 ## 3. The look: hand-made, not generated
@@ -66,15 +70,40 @@ All sizes are pixels on the 1920 x 1080 canvas.
 | 9 | Hexagon steps on a rail | Pale rail behind three hexagons (pink, dark purple, pink), white line icons, closing band in pink. |
 | 10 | Pricing table | Brand Bible: 4px corners, no capsule chain (it looks goofy). Option under review: Brand Bible table with only the two outer ends of each row rounded. |
 
-## 5. Text on slides
+## 5. Space and layout logic
+
+**White space.** Content sits balanced on the slide, top to bottom. Never bunch the content high and leave a big blank strip at the bottom: move the boxes down or space them out. A box with a lot of blank space inside is a box that's too big for its words, so move the text up to fill it or resize the box.
+
+**Rows that look paired must be paired.** Never stack two rows with the same number of items (four logo boxes over four text blocks, say) unless each item really belongs to the one above it, because readers assume the box on top matches the text underneath. When the rows aren't pairs, give the second row its own label and a different grid (a 2 x 2 under a row of four, three per line under four), or pair them for real.
+
+## 6. Text on slides
 
 - Never leave a single word or number alone on the last line. Even the lines out.
 - Headlines and short subtext run on one line when they fit.
 - "and" becomes "&" in headers, subheads, tags, captions and lists; paragraphs keep "and".
 - Body text at 19px or more on the 1920 canvas.
 - Words on photos must read: no glows or text shadows; only the title sits on an image.
+- On picture slides, text sits straight on the calmest part of the image, never in a box or band. Small details go in all caps on that calm part.
+- No black, pink or purple highlight boxes behind words.
+- Slide instructions are cut to one short line per step or card.
 
-## 6. What not to copy from the old decks
+## 7. Pictures
+
+- Never crop off an image's subject (the fish in the balloon, the whale). Test where the crop falls at every slide size.
+- The pink ribbon road picture is never used.
+- For fresh covers and closers, use Dominique's picks in Cloudinary: `ai-crm/brand-assets/cu-wings-internal-picks`.
+
+## 8. Workshop decks
+
+- Every section opens with its own breaker slide: the section title on a full visual.
+- Every hands-on block gets one slide that stays up the whole time, with the task written out and a very big countdown.
+
+## 9. Reviewing versions
+
+- Choices between versions go in a Claude artifact with votes (A, B, Both, None) and a comment box.
+- A version adapted from feedback always sits next to the old one, labelled OLD.
+
+## 10. What not to copy from the old decks
 
 - Justified body text (wide gaps between words).
 - Stickers covering headline letters.
@@ -85,6 +114,7 @@ All sizes are pixels on the 1920 x 1080 canvas.
 - Yellow highlight words.
 - Grey tiles with a pink top border (the generic AI look).
 
-## 7. Applied so far
+## 11. Applied so far
 
 - `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V14 DNA Options.html` (Desktop/General Credentials): the FS credentials with this DNA, A and B options on seven slides for review.
+- `Final Upgrade AI - Media Credentials - Nov 2026 - V19.html` and `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V19.html` (Desktop/General Credentials): the short general credentials, with the space and layout rules applied. Use these as the model of the finished look.
