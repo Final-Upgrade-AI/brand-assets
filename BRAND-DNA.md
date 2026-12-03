@@ -1,6 +1,6 @@
 # Brand DNA: the official rulebook
 
-This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Nov 27, 2026, from Dominique's decisions in the Deck Design DNA review.
+This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Dec 3, 2026, from Dominique's decisions in the Deck Design DNA review.
 
 The DNA came from reverse-engineering the team's hand-built decks (the Masterdeck and the 11 decks in the creds archive, 227 pages) and rebuilding each pattern in code, so AI-built work can look as designed as the hand-built work.
 
@@ -40,7 +40,7 @@ Open decision: the logo files in this repo (`fu/`, `cu/`, `brandmark/`, `astroca
 
 ## 3. The look: hand-made, not generated
 
-Content slides use the rounded hand-made look of the team's best decks: rounded boxes (12px), pill-shaped tabs on box edges, tight gutters. Pricing tables are the exception (see pattern 10).
+Content slides use the rounded hand-made look of the team's best decks: rounded boxes (12px), pill-shaped tabs on box edges, tight gutters.
 
 The eight moves that make it look designed:
 
@@ -68,7 +68,6 @@ All sizes are pixels on the 1920 x 1080 canvas.
 | 7 | White outline stats on pink | Pink ground, 3px white outline boxes, four-point sparkles in the gaps. Highlight words in dark purple. |
 | 8 | Icon-header pathway cards | 4px dark purple outline, lavender body, white header band with a divider, line icon top right. "Perfect for:" bold, description in italics. Upgrade University's look. |
 | 9 | Hexagon steps on a rail | Pale rail behind three hexagons (pink, dark purple, pink), white line icons, closing band in pink. |
-| 10 | Pricing table | Brand Bible: 4px corners, no capsule chain (it looks goofy). Option under review: Brand Bible table with only the two outer ends of each row rounded. |
 
 ## 5. Space and layout logic
 

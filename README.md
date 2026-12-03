@@ -29,7 +29,6 @@ The full rules are in [BRAND-DNA.md](BRAND-DNA.md), the official design DNA (Nov
 | Brand purple | `#812DFF` | Only on its own, never in the same line or element as pink. |
 | Ink | `#14101C` | Body text. |
 | Hairline | `#E5B2D3` | 2px box frames. |
-| Ascent green | `#39FF14` | Ascent Capital surfaces only. |
 
 Note: the pink logo files here are still in the old `#FF00B9`, pending re-export in `#FF2DB6`.
 
