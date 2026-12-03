@@ -38,6 +38,13 @@ Open decision: the logo files in this repo (`fu/`, `cu/`, `brandmark/`, `astroca
 - Client logos in one row look the same size. Compare them side by side; no single logo looks giant.
 - When the company name is written out, don't repeat it right next to the logo. The logo sits alone, top right on docs and designs.
 - Every cover carries the Final Upgrade logo, plus the client's logo on a client deck. The cover is the frame people see on the post-workshop microsite, so a cover with no logo of ours shows nothing of who made it.
+- **Logos with labels, not logos in a row** (Dec 3, Hearst HR cover). Each logo sits beside the words it belongs to:
+  - The client's logo goes top right, with the audience and date right beside it: `[client logo] | International HR Team | Dec 2026`. Drop the client's name from that label, the logo already says it.
+  - Our logo goes bottom left (or bottom right, under the title), right beside the speaker: `[Final Upgrade logo] Dominique Rose Van-Winther / Co-founder & CEO`. Drop "Final Upgrade AI" from the title, the logo already says it.
+  - Never write a company name next to its own logo.
+- **Logo and label alignment.** A logo and the label beside it share one centre line (vertically centred), never top or baseline aligned.
+- **Logo size by eye, not by pixel height.** Match visual weight, not the box height: a wordmark's letters are a little taller than the caps of the label beside it (about 1.3x), and the Final Upgrade pill is about as tall as the two-line name block beside it. Check each pairing at slide size; neither element may look bigger than the other.
+- **Check the cover where it is seen.** The cover is also the frame on the post-workshop microsite ("Take a look at the deck"). Look at it there after every change: same title size, same colours, both logos visible.
 
 ## 3. The look: hand-made, not generated
 
