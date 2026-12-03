@@ -37,6 +37,7 @@ Open decision: the logo files in this repo (`fu/`, `cu/`, `brandmark/`, `astroca
 - The logo always contrasts with what's behind it: a white logo never sits on a light patch (a pale sky, say). Check the logo's contrast on every slide.
 - Client logos in one row look the same size. Compare them side by side; no single logo looks giant.
 - When the company name is written out, don't repeat it right next to the logo. The logo sits alone, top right on docs and designs.
+- Every cover carries the Final Upgrade logo, plus the client's logo on a client deck. The cover is the frame people see on the post-workshop microsite, so a cover with no logo of ours shows nothing of who made it.
 
 ## 3. The look: hand-made, not generated
 
@@ -84,13 +85,17 @@ All sizes are pixels on the 1920 x 1080 canvas.
 - Words on photos must read: no glows or text shadows; only the title sits on an image.
 - On picture slides, text sits straight on the calmest part of the image, never in a box or band. Small details go in all caps on that calm part.
 - No black, pink or purple highlight boxes behind words.
+- On a dark background, every word and every logo is white or a very light colour. Never dark text, gray text or dark purple on a dark ground (Dec 3).
+- Cover titles are big: the title fills a good part of the slide (around 90 to 110px on the 1280 canvas), and the details under it stay large enough to read from the back of the room.
 - Slide instructions are cut to one short line per step or card.
 
 ## 7. Pictures
 
 - Never crop off an image's subject (the fish in the balloon, the whale). Test where the crop falls at every slide size.
 - The pink ribbon road picture is never used.
-- For fresh covers and closers, use Dominique's picks in Cloudinary: `ai-crm/brand-assets/cu-wings-internal-picks`.
+- For fresh covers and closers, use Dominique's picks in Cloudinary: `ai-crm/brand-assets/cu-wings-internal-picks` (tag `dominique-pick`).
+- **Covers use our strongest imagery** (Dec 3). The cover makes the first impression, so it gets one of the best pictures we have: light, whimsical, bubble gum positive (the pink cloud sheep, AstroCat on a pink cloud, the pink cloud balloon). Never a dark, moody or night picture on a cover. The Hearst HR clock at dusk is the example of what not to do.
+- **Image feelings tracker.** How Dominique feels about a picture lives on the asset in Cloudinary, as context keys: `dom_feel` (`love`, `like`, `meh` or `no`), `dom_feel_at` (date), `dom_note` (her words, short) and `dom_uses` (how many decks use it). Search with `context.dom_feel:love`. Before picking a picture, prefer `love`, never use `no`. Record her reaction the moment she gives one.
 
 ## 8. Workshop decks
 
