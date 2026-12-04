@@ -146,6 +146,9 @@ Added Dec 4, 2026, from Dominique's review of the HSBC Group Communications page
 - **Selling an experience, show the experience.** Upgrade University and any gamified offer are never sold with a grid of platform screenshots. Build the experience itself: the level path, a leaderboard, a weekly mission checklist, a quiz question, short video lessons, skills by team, the coach view, badges and the certificate. Label it as sample data.
 - **Numbered option grids use the shared-edge grid** (section 4, pattern 6) with big pink numerals and a short label per item, never grey tiles with a pink top border.
 - **Stats sit on pink as white outline boxes** with sparkles in the gaps (pattern 7).
+- **One set of page edges.** Every section, band and footer sits on the same container width (the same left and right margins), on screen and in print. Never give one section its own width override: that is how the HSBC next steps drifted to the far left edge of the PDF. Full-bleed bands carry colour to the edges, but their content still sits on the shared container.
+- **Client logos are current and sharp.** Use the client's current logo (check their own website), at least 2x the size it is shown, never an old or low-resolution file. On a photo, a full-colour client logo sits on a white pill so its white parts don't look cut out.
+- **Wordmark proportions.** Check a logo's width to height against the client's own site. Where a client has a long and a short lockup (Evocabank vs Evoca), use the short one in tiles.
 - **A full UI/UX review before anything goes out.** Look at every page or slide at its real size, desktop and phone: empty strips, lonely last words, crops through a subject, logo contrast, nested boxes, uneven logos, text addressed to one person.
 
 ### 12.2 HTML pages (one-file pages, artifacts, previews)
