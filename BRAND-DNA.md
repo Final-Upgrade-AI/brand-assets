@@ -1,6 +1,6 @@
 # Brand DNA: the official rulebook
 
-This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Dec 3, 2026, from Dominique's decisions in the Deck Design DNA review.
+This is the official design DNA for Final Upgrade AI, Creative Upgrade and Upgrade University. Decks, pages, proposals, credentials and microsites follow it. Last updated Dec 4, 2026: format rules for HTML pages, websites, PDFs and PPT added from Dominique's HSBC proposal review (section 12).
 
 The DNA came from reverse-engineering the team's hand-built decks (the Masterdeck and the 11 decks in the creds archive, 227 pages) and rebuilding each pattern in code, so AI-built work can look as designed as the hand-built work.
 
@@ -124,8 +124,60 @@ All sizes are pixels on the 1920 x 1080 canvas.
 - Lonely last words on a line.
 - Yellow highlight words.
 - Grey tiles with a pink top border (the generic AI look).
+- Plain grids of platform screenshots to sell an experience (they never look fun).
 
 ## 11. Applied so far
 
 - `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V14 DNA Options.html` (Desktop/General Credentials): the FS credentials with this DNA, A and B options on seven slides for review.
 - `Final Upgrade AI - Media Credentials - Nov 2026 - V19.html` and `Final Upgrade AI - Financial Services Credentials - Nov 2026 - V19.html` (Desktop/General Credentials): the short general credentials, with the space and layout rules applied. Use these as the model of the finished look.
+
+## 12. Rules by format
+
+Added Dec 4, 2026, from Dominique's review of the HSBC Group Communications page and PDF. Sections 1 to 11 still apply to every format. Where a format rule below is stricter, it wins.
+
+### 12.1 Every format
+
+- **Never a box in a box.** One level of container. A card holds words, a list, a button or a picture, never another filled or framed box. A label goes on the card's edge (straddle tab) or as a tilted sticker, not in a box inside the card. A coloured section is a full-width band, not a box sitting inside the page with more boxes inside it.
+- **Pictures run full bleed.** A picture used as a cover or a section ground runs to every edge. No white frame around it, on screen or in print.
+- **Corners.** Cards and boxes 12px. Tabs, stickers, buttons and photo tags are pills.
+- **Logo walls look even.** Trim each logo's empty margin, then give every logo the same area (width x height), capped to the tile. Tiles are white with the 2px hairline, so a logo with its own white ground never shows as a box. Compare the row side by side before it goes out: no giant or tiny logo.
+- **Firms that are not clients** (BlackRock, Julius Bär, aberdeen) sit in their own row under the label "We have also trained leaders from". The label goes above the row, never beside it.
+- **Shared documents are not addressed to one person.** No "For Lisa" eyebrows or "Lucy, feel free to..." in a section a whole client team reads. Names belong in the next steps only.
+- **Selling an experience, show the experience.** Upgrade University and any gamified offer are never sold with a grid of platform screenshots. Build the experience itself: the level path, a leaderboard, a weekly mission checklist, a quiz question, short video lessons, skills by team, the coach view, badges and the certificate. Label it as sample data.
+- **Numbered option grids use the shared-edge grid** (section 4, pattern 6) with big pink numerals and a short label per item, never grey tiles with a pink top border.
+- **Stats sit on pink as white outline boxes** with sparkles in the gaps (pattern 7).
+- **A full UI/UX review before anything goes out.** Look at every page or slide at its real size, desktop and phone: empty strips, lonely last words, crops through a subject, logo contrast, nested boxes, uneven logos, text addressed to one person.
+
+### 12.2 HTML pages (one-file pages, artifacts, previews)
+
+- One self-contained file. Assets on relative paths.
+- A sticky menu with a link to every section, and the active section lit in pink.
+- Motion: slow Cloudinary motion textures (boomerang loops) on pink and purple bands, slow drift on whimsical pictures, reveal on scroll. Everything stops for `prefers-reduced-motion`.
+- Interactive where it sells: anything that is clickable in the real product is clickable on the page (tabs, levels, a quiz, a checklist that adds points).
+- Checks: `scripts/check_colours.py`, no sideways scroll at 390px wide, every image loads, no console errors.
+
+### 12.3 Websites and microsites (The Stage)
+
+- One link and one login per client, opening a landing page with real visuals: a full-bleed whimsical hero with one flat pink panel, then the content.
+- Every client page carries a menu, our credentials (client logo walls, the stats band, stage photos, founders) and a next steps band at the end.
+- Room to breathe between sections (120px, 72px on a phone); tight 12px gutters inside a row of cards.
+- Full-width colour bands for the big moments: dark purple for Upgrade University, pink for next steps.
+- Links go out as thestage.finalupgrade.ai. Every page has its tracker.
+
+### 12.4 PDFs
+
+- A4, zero page margin, every page full bleed.
+- Print from the same HTML as the page (a print stylesheet), so the PDF mirrors the page section by section. Never a separate, summarised layout unless one is asked for.
+- Plan the pages: each page is one group of sections that fits, with the content balanced top to bottom. No blank strip at the bottom, no card split across two pages, no lonely section spilling onto a new page. Fill a short page with a full-bleed picture band.
+- Cover: the full-bleed picture, the client's logo top right with the audience and date beside it, our logo bottom left beside the speaker's name and title, and a QR code with the link on its own white tile ("If the bank network blocks it, scan this on your phone").
+- Client names appear as their logos, never as plain text.
+- Interactive parts print in a "played" state: one mission step ticked, the quiz answered, the leaderboard bars full.
+- Before it goes out: render every page to an image and look at each one.
+
+### 12.5 PPT and slides
+
+- 1920 x 1080 canvas, the patterns in section 4, the logo rules in section 2 and the text rules in section 6.
+- Every section opens on a breaker slide with a full visual; picture slides run full bleed.
+- Text stays live and editable: never bake words into a picture.
+- Poppins for titles, Roboto for body. When a .pptx is the deliverable, embed the fonts or use the closest safe fallback and check every slide after export.
+- Send the one-page HTML deck preview with every build or revision, and run the line-break check.
