@@ -18,6 +18,10 @@ Migrated from the founder-side folder D90 · Tue 18 Aug 2026 · one deliberate e
 | `scripts/` | `check_colours.py`, the colour check every design runs before it goes out |
 | `b64/` | Base64-embedded versions for HTML builds · ⚠ `astrocat-pink-b64.txt` predates the 10 Aug crop · regenerate before next use |
 
+## Background library
+
+Need a visual? Browse and choose from the [background library](https://claude.ai/artifact/CRhAaufH2TBxEeJKoG22LS): looping backgrounds and 3:1, 4:1 and 5:1 banner loops, with team votes. How to use it: [BRAND-DNA.md](BRAND-DNA.md), section 7.
+
 ## Color tokens
 
 The full rules are in [BRAND-DNA.md](BRAND-DNA.md), the official design DNA (Nov 20, 2026).
